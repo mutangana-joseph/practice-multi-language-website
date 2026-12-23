@@ -84,9 +84,12 @@
     </section>
     <div class="overlay" id="overlay">
         <div class="box">
+            <div class="error-circle" id="error-circle">
+                <i class="fas fa-times"></i>
+            </div>
             <div class="loading" id="loading">
             </div>
-            <p>Changing language...</p>
+            <p id="load-message"></p>
         </div>
     </div>
     <script src="{{url_for('static', filename='js/script.js')}}" defer></script>

@@ -180,15 +180,33 @@ article{
     gap: 20px;
     padding: 10px;
     color: #fff;
+    text-align: center;
 }
-.loading {
+.loading,.error-circle {
     width: 40px;
     height: 40px;
     border-radius: 50%;
     border: 8px solid rgba(0, 0, 0, 0.1);
+    display: none;
+    
+    
+}
+
+.loading{
     border-top: 8px solid white;
     animation: spin 0.8s linear infinite;
+}
+
+.error-circle{
+    padding: 5px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
     
+}
+.error-circle i{
+    font-size: 34px;
+    color: red;
 }
 
 @keyframes spin {
