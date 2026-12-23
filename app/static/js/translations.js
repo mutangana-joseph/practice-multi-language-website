@@ -1,4 +1,5 @@
 const languageSelector = document.getElementById("user-lang");
+const overlay =document.getElementById('overlay')
 
 fetch("/static/translations/en/home.json")
     .then(response => response.json())
@@ -19,7 +20,11 @@ languageSelector.addEventListener('change', function(){
             .then(data => {
                  document.querySelectorAll("[data-i18n]").forEach(element => {
                     const key = element.getAttribute("data-i18n");
-                    element.textContent=data[key];
+                     overlay.style.display='flex';
+                     setTimeout(function () {
+                         overlay.style.display = 'none';
+                         element.textContent = data[key];
+                     }, 2000)
 
                 });
             });
@@ -30,7 +35,12 @@ languageSelector.addEventListener('change', function(){
             .then(data => {
                 document.querySelectorAll("[data-i18n]").forEach(element => {
                     const key = element.getAttribute("data-i18n");
-                    element.textContent=data[key];
+                    overlay.style.display = 'flex';
+                    setTimeout(function(){
+                        overlay.style.display = 'none';
+                        element.textContent = data[key];
+                    },2000)
+                   
 
                 });
                 
