@@ -1,26 +1,39 @@
 const languageSelector = document.getElementById("user-lang");
-const pageHeader = document.getElementById("page-header")
-fetch("/static/translations/en/header.json")
+
+fetch("/static/translations/en/home.json")
     .then(response => response.json())
     .then(data => {
-        pageHeader.innerHTML = ` ${data['page-header']}`;
+        document.querySelectorAll("[data-i18n]").forEach(element => {
+            const key = element.getAttribute("data-i18n");
+            element.textContent = data[key];
+
+        });
     });
 
 
-languageSelector.addEventListener('input', function(){
+languageSelector.addEventListener('change', function(){
     
     if (languageSelector.value === 'rw') {
-        fetch("/static/translations/rw/header.json")
+        fetch("/static/translations/rw/home.json")
             .then(response => response.json())
             .then(data => {
-                pageHeader.innerHTML =` ${data['page-header']}`;
+                 document.querySelectorAll("[data-i18n]").forEach(element => {
+                    const key = element.getAttribute("data-i18n");
+                    element.textContent=data[key];
+
+                });
             });
     }
     else if(languageSelector.value === 'en') {
-        fetch("/static/translations/en/header.json")
+        fetch("/static/translations/en/home.json")
             .then(response => response.json())
             .then(data => {
-                pageHeader.innerHTML = ` ${data['page-header']}`;
+                document.querySelectorAll("[data-i18n]").forEach(element => {
+                    const key = element.getAttribute("data-i18n");
+                    element.textContent=data[key];
+
+                });
+                
             });
     }
 
