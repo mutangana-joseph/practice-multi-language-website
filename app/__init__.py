@@ -1,4 +1,4 @@
-from flask import Flask, blueprints
+from flask import Flask
 from app.routes import create_blueprints
 
 def create_app():

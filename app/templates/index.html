@@ -12,7 +12,7 @@
 <body>
     
     <header>
-        <div class="filter-red">Pro</div>gramming <div class="filter-red">La</div>nguages
+        <span id="page-header"></span>
     </header>
     <nav id="nav">
         <ul>
@@ -24,12 +24,10 @@
         </ul>
         <div class="user_lang">
             <i class="fas fa-globe"></i>
-            <form action="" method="get">
-                <select name="user_lang" id="user_lang">
-                    <option value="eng">English</option>
-                    <option value="kiny">Kinyarwanda</option>
-                </select>
-            </form>
+            <select name="user_lang" id="user-lang">
+                <option value="en">English</option>
+                <option value="rw">Kinyarwanda</option>
+            </select>
         </div>
     </nav>
     <section class="hero">
@@ -77,6 +75,7 @@
             </div>
         </div>
     </section>
-    <script src="{{url_for('static', filename='js/script.js')}}"></script>
+    <script src="{{url_for('static', filename='js/script.js')}}" defer></script>
+    <script src="{{url_for('static', filename='js/translations.js')}}" defer></script>
 </body>
 </html>
