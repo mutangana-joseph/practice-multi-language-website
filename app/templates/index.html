@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <title>Cards</title>
 </head>
 <body>
@@ -19,20 +19,18 @@
             <li><a href="#java">Java</a></li>
             <li><a href="#js">JavaScript</a></li>
             <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li><li><a href="#java">Java</a></li>
-            <li><a href="#js">JavaScript</a></li>
-            <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li><li><a href="#java">Java</a></li>
-            <li><a href="#js">JavaScript</a></li>
-            <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li><li><a href="#java">Java</a></li>
-            <li><a href="#js">JavaScript</a></li>
-            <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li><li><a href="#java">Java</a></li>
-            <li><a href="#js">JavaScript</a></li>
-            <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li>
+            <li><a href="#html">HTML5</a></li><li>
+            
         </ul>
+        <div class="user_lang">
+            <i class="fas fa-globe"></i>
+            <form action="" method="get">
+                <select name="user_lang" id="user_lang">
+                    <option value="eng">English</option>
+                    <option value="kiny">Kinyarwanda</option>
+                </select>
+            </form>
+        </div>
     </nav>
     <section class="hero">
         <div class="intro">
