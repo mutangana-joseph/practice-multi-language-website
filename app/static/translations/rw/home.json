@@ -1,7 +1,12 @@
 {
+    "page-title":"Indimi za programu",
     "page-header": "Indimi zo Gukora Porogaramu",
     "hero-intro": "Gwino twigane indimi za programu",
     "hero-desc": "Reka twige gukora programu tureme isi y'ikoranabuhanga",
+    "html5": "HTML5",
+    "py": "Python",
+    "js": "JavaScript",
+    "java": "Java",
     "java-desc": "Java ni rumwe mundimi za programu zifashishwa mugukora apulikasiyo",
     "js-desc": "JavaScript ni rumwe mundimi za programu rukoreshwa muguhindura imyifatire ya apulukasiyo",
     "py-desc": "Python ni rumwe mundimi za programu rworoshye gukoresha kandi rukoresha muri mashini z'ubwenge buhangano",

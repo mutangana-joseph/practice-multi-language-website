@@ -7,7 +7,7 @@
         integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
         crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-    <title>Cards</title>
+    <title data-i18n="page-title"></title>
 </head>
 <body>
     
@@ -16,10 +16,10 @@
     </header>
     <nav id="nav">
         <ul>
-            <li><a href="#java">Java</a></li>
-            <li><a href="#js">JavaScript</a></li>
-            <li><a href="#py">Python</a></li>
-            <li><a href="#html">HTML5</a></li><li>
+            <li><a href="#java" data-i18n="java"></a></li>
+            <li><a href="#js" data-i18n="js"></a></li>
+            <li><a href="#py" data-i18n="py"></a></li>
+            <li><a href="#html" data-i18n="html5"></a></li><li>
             
         </ul>
         <div class="user_lang">
@@ -44,7 +44,7 @@
                 <i class="fab fa-java"></i>
             </div>
             <div class="desc java" >
-                <span>Java</span>
+                <span data-i18n="java"></span>
                 <article data-i18n="java-desc"></article>
             </div>
         </div>
@@ -55,7 +55,7 @@
             </div>
             
             <div class="desc js">
-                <span>JavaScript</span>
+                <span data-i18n="js"></span>
                 <article data-i18n="js-desc">
                     
                 </article>
@@ -66,7 +66,7 @@
                 <i class="fab fa-python"></i>
             </div>
             <div class="desc python">
-                <span>Python</span>
+                <span data-i18n="py"></span>
                 <article data-i18n="py-desc"></article>
         
             </div>
@@ -76,7 +76,7 @@
                 <i class="fab fa-html5"></i>
             </div>
             <div class="desc html5">
-                <span>HTML5</span>
+                <span data-i18n="html5"></span>
                 <article data-i18n="html-desc"></article>
         
             </div>
