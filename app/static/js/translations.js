@@ -42,7 +42,7 @@ function loadContents(language, loadingMessage, errorMessage) {
                     errorCircle.style.display = 'none';
                     languageSelector.value = selectedLanguage;
 
-                }, 2000)
+                }, 5000)
 
             }, 2000)
 
@@ -54,7 +54,7 @@ function loadContents(language, loadingMessage, errorMessage) {
 languageSelector.addEventListener('change', function () {
 
     if (languageSelector.value === 'rw') {
-        loadContents("rw", "Guhindura ururimi", rwError);
+        loadContents("r", "Guhindura ururimi", rwError);
 
     }
     else if (languageSelector.value === 'en') {
