@@ -9,12 +9,14 @@ loadMessage.textContent='Loading contents';
 loading.style.display='flex';
 fetch("/static/translations/en/home.json")
     .then(response => {
+        
         if (!response.ok) {
             throw new Error("Loading contents failed.")
         }
         return response.json()
     })
     .then(data => {
+
         document.querySelectorAll("[data-i18n]").forEach(element => {
             const key = element.getAttribute("data-i18n");
                 element.textContent = data[key];
@@ -24,7 +26,6 @@ fetch("/static/translations/en/home.json")
     })
     .catch(error => {
         setTimeout(function () {
-            overlay.style.display = 'flex';
             loading.style.display = 'none';
             errorCircle.style.display = 'flex';
             loadMessage.textContent = error;
@@ -45,7 +46,7 @@ let selectedLanguage=languageSelector.value;
 languageSelector.addEventListener('change', function(){
     
     if (languageSelector.value === 'rw') {
-        selectedLanguage = 'rw';
+       
         overlay.style.display = 'flex';
         loading.style.display = 'flex';
         loadMessage.textContent = 'Guhindura ururimi...';
@@ -61,12 +62,14 @@ languageSelector.addEventListener('change', function(){
                     const key = element.getAttribute("data-i18n");
                      
                                        
-                         element.textContent = data[key];
+                    element.textContent = data[key];
+                    selectedLanguage = 'rw';
                 });
                 overlay.style.display = 'none';
             })
             .catch(error =>{
                 setTimeout(function(){
+                    languageSelector.value = selectedLanguage;
                     loading.style.display = 'none';
                     errorCircle.style.display = 'flex';
                     loadMessage.textContent = error;
@@ -85,7 +88,7 @@ languageSelector.addEventListener('change', function(){
             
     }
     else if(languageSelector.value === 'en') {
-        selectedLanguage = 'en';
+        
         overlay.style.display = 'flex';
         loading.style.display = 'flex';
         loadMessage.textContent = 'Please wait...';
@@ -100,7 +103,8 @@ languageSelector.addEventListener('change', function(){
                 document.querySelectorAll("[data-i18n]").forEach(element => {
                     const key = element.getAttribute("data-i18n");
                     
-                        element.textContent = data[key];
+                    element.textContent = data[key];
+                    selectedLanguage = 'en';
 
                     
 
@@ -109,6 +113,7 @@ languageSelector.addEventListener('change', function(){
             })
             .catch(error => {
                 setTimeout(function () {
+                    languageSelector.value = selectedLanguage;
                     loading.style.display = 'none';
                     errorCircle.style.display = 'flex';
                     loadMessage.textContent = error;
