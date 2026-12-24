@@ -35,7 +35,7 @@ function loadContents(language, loadingMessage, errorMessage) {
             setTimeout(function () {
                 loading.style.display = 'none';
                 errorCircle.style.display = 'flex';
-                loadMessage.textContent = error;
+                loadMessage.textContent = error.message;
                 setTimeout(function () {
                     overlay.style.display = 'none';
                     loading.style.display = 'none';
@@ -59,7 +59,6 @@ languageSelector.addEventListener('change', function () {
     }
     else if (languageSelector.value === 'en') {
         loadContents("en", "Please wait", enError);
-
 
     }
 
