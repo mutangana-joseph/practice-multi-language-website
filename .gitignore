@@ -1,0 +1,5 @@
+test-connection.py
+__pycache__
+.env
+venv
+.vscode
